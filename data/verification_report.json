@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-11-27T09:17:13+00:00",
+  "generated_at_utc": "2026-11-30T09:37:55+00:00",
   "scope": "bibliographic identity only; NOT HFpEF eligibility, clinical extraction or physician validation",
-  "total_candidates": 4743,
-  "local_metadata_passed": 4743,
+  "total_candidates": 4746,
+  "local_metadata_passed": 4746,
   "local_metadata_flagged": 0,
-  "online_identity_matched": 139,
+  "online_identity_matched": 158,
   "online_identity_mismatched": 0,
-  "online_identity_unavailable": 0,
-  "online_identity_not_checked": 4604,
+  "online_identity_unavailable": 1,
+  "online_identity_not_checked": 4587,
   "online_attempted_this_run": 20,
-  "unverified_clinical_records": 4743,
+  "unverified_clinical_records": 4746,
   "not_a_comprehensive_search": true
 }
