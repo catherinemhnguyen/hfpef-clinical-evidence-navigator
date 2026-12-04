@@ -1,6 +1,6 @@
 {
   "project": "HFpEF Clinical Evidence Navigator",
-  "generated_at": "2026-12-02T10:40:55+00:00",
+  "generated_at": "2026-12-04T09:20:25+00:00",
   "discovery_method": "Public API bibliographic discovery; clinical eligibility and outcome review pending",
   "not_systematic_review": true,
   "candidates": [
@@ -15,6 +15,21 @@
       "journal": "Journal of cardiac failure",
       "publication_type": "Journal Article, Practice Guideline",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42822640/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-42977544",
+      "source": "PubMed",
+      "pmid": "42977544",
+      "nct_id": "",
+      "doi": "10.1111/dom.71493",
+      "title": "Dose-Exposure-Response Analysis of Finerenone on Serum Potassium and Cardiovascular Outcomes Among Patients With Heart Failure: Insights From FINEARTS-HF.",
+      "year": 2027,
+      "journal": "Diabetes, obesity & metabolism",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42977544/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -90,6 +105,21 @@
       "journal": "Zhonghua yi xue za zhi",
       "publication_type": "English Abstract, Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41986123/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43126929",
+      "source": "PubMed",
+      "pmid": "43126929",
+      "nct_id": "",
+      "doi": "10.1007/s00059-026-05403-8",
+      "title": "[European Society of Cardiology guidelines 2026 on heart failure].",
+      "year": 2026,
+      "journal": "Herz",
+      "publication_type": "English Abstract, Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126929/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -1035,6 +1065,21 @@
       "journal": "International journal of cardiology",
       "publication_type": "Journal Article, Observational Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42710812/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43121796",
+      "source": "PubMed",
+      "pmid": "43121796",
+      "nct_id": "",
+      "doi": "10.2147/DDDT.S643813",
+      "title": "Astragaloside IV: From Multi-Target Networks to the Gut-Organ Axis - Bridging the Clinical Translation Gap.",
+      "year": 2026,
+      "journal": "Drug design, development and therapy",
+      "publication_type": "Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121796/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -2435,6 +2480,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-42841533",
+      "source": "PubMed",
+      "pmid": "42841533",
+      "nct_id": "",
+      "doi": "10.1080/03007995.2026.2741494",
+      "title": "Dapagliflozin and ventricular repolarization across heart failure phenotypes.",
+      "year": 2026,
+      "journal": "Current medical research and opinion",
+      "publication_type": "Journal Article, Observational Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42841533/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-41806003",
       "source": "PubMed",
       "pmid": "41806003",
@@ -2880,21 +2940,6 @@
       "journal": "BMJ open",
       "publication_type": "Journal Article, Observational Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41535077/",
-      "discovery_status": "Pending screening",
-      "source_kind": "Journal publication",
-      "provenance": "PubMed ESummary API"
-    },
-    {
-      "id": "pmid-42977544",
-      "source": "PubMed",
-      "pmid": "42977544",
-      "nct_id": "",
-      "doi": "10.1111/dom.71493",
-      "title": "Dose-Exposure-Response Analysis of Finerenone on Serum Potassium and Cardiovascular Outcomes Among Patients With Heart Failure: Insights From FINEARTS-HF.",
-      "year": 2026,
-      "journal": "Diabetes, obesity & metabolism",
-      "publication_type": "Journal Article",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42977544/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -4745,6 +4790,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43131161",
+      "source": "PubMed",
+      "pmid": "43131161",
+      "nct_id": "",
+      "doi": "10.1161/CIRCHEARTFAILURE.126.014643",
+      "title": "Hepatic Fibrosis Scores in Heart Failure With Preserved Ejection Fraction: Prognostic Significance and Proteomic Pathways.",
+      "year": 2026,
+      "journal": "Circulation. Heart failure",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131161/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-42465912",
       "source": "PubMed",
       "pmid": "42465912",
@@ -5805,6 +5865,21 @@
       "journal": "JACC. Heart failure",
       "publication_type": "Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41411481/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-41873743",
+      "source": "PubMed",
+      "pmid": "41873743",
+      "nct_id": "",
+      "doi": "10.1093/ejhf/xuag057",
+      "title": "Liver-related outcomes in patients with tricuspid regurgitation.",
+      "year": 2026,
+      "journal": "European journal of heart failure",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41873743/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -9035,6 +9110,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43130531",
+      "source": "PubMed",
+      "pmid": "43130531",
+      "nct_id": "",
+      "doi": "10.1016/j.jchf.2026.103504",
+      "title": "Temporal Trends in Mortality and Causes of Death in Heart Failure Clinical Trials: A Systematic Review and Meta-Regression Analysis.",
+      "year": 2026,
+      "journal": "JACC. Heart failure",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130531/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-41819281",
       "source": "PubMed",
       "pmid": "41819281",
@@ -9705,6 +9795,21 @@
       "journal": "Frontiers in cardiovascular medicine",
       "publication_type": "Journal Article, Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41908059/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43122062",
+      "source": "PubMed",
+      "pmid": "43122062",
+      "nct_id": "",
+      "doi": "10.2147/VHRM.S631768",
+      "title": "Utilizing the Reflected Wave Transit Time as a Surrogate for Assessing Vascular Health and Out-of-Office Monitoring of Vascular Coupling in Heart Failure Patients.",
+      "year": 2026,
+      "journal": "Vascular health and risk management",
+      "publication_type": "Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122062/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -71310,16 +71415,16 @@
       "source": "PubMed",
       "query_label": "hfpef",
       "query": "(\"heart failure with preserved ejection fraction\"[Title/Abstract] OR HFpEF[Title/Abstract] OR \"diastolic heart failure\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 4019,
-      "retrieved": 4019,
+      "reported_matches": 4026,
+      "retrieved": 4026,
       "search_truncated": false
     },
     {
       "source": "PubMed",
       "query_label": "hfmrEF",
       "query": "(\"heart failure with mildly reduced ejection fraction\"[Title/Abstract] OR HFmrEF[Title/Abstract] OR \"heart failure with normal ejection fraction\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 718,
-      "retrieved": 718,
+      "reported_matches": 719,
+      "retrieved": 719,
       "search_truncated": false
     },
     {
