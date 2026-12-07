@@ -1,6 +1,6 @@
 {
   "project": "HFpEF Clinical Evidence Navigator",
-  "generated_at": "2026-12-04T09:20:25+00:00",
+  "generated_at": "2026-12-07T09:39:07+00:00",
   "discovery_method": "Public API bibliographic discovery; clinical eligibility and outcome review pending",
   "not_systematic_review": true,
   "candidates": [
@@ -28,8 +28,23 @@
       "title": "Dose-Exposure-Response Analysis of Finerenone on Serum Potassium and Cardiovascular Outcomes Among Patients With Heart Failure: Insights From FINEARTS-HF.",
       "year": 2027,
       "journal": "Diabetes, obesity & metabolism",
-      "publication_type": "Journal Article",
+      "publication_type": "Journal Article, Randomized Controlled Trial, Multicenter Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42977544/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-42790752",
+      "source": "PubMed",
+      "pmid": "42790752",
+      "nct_id": "",
+      "doi": "10.1016/j.ijcard.2026.134929",
+      "title": "Endomyocardial fibrosis in adults: multimodality imaging phenotype and independent predictors of mortality.",
+      "year": 2027,
+      "journal": "International journal of cardiology",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42790752/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -2975,6 +2990,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "nct-NCT07974668",
+      "source": "ClinicalTrials.gov",
+      "pmid": "",
+      "nct_id": "NCT07974668",
+      "doi": "",
+      "title": "Early Assessment of the Safety and Feasibility of ContraBandTM in Subjects With Heart Failure With Preserved Ejection Fraction (HFpEF)",
+      "year": 2026,
+      "journal": "",
+      "publication_type": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT07974668",
+      "discovery_status": "Pending screening",
+      "source_kind": "Trial registry",
+      "provenance": "ClinicalTrials.gov API v2"
+    },
+    {
       "id": "pmid-42433133",
       "source": "PubMed",
       "pmid": "42433133",
@@ -3260,16 +3290,16 @@
       "provenance": "PubMed ESummary API"
     },
     {
-      "id": "pmid-42301946",
+      "id": "pmid-43138127",
       "source": "PubMed",
-      "pmid": "42301946",
+      "pmid": "43138127",
       "nct_id": "",
       "doi": "10.1159/000553072",
       "title": "Effects of Exercise Mode and Intensity on Retinal Microvascular Structure and Function in Heart Failure Patients with Preserved Ejection Fraction: A Pilot Exercise Intervention Trial.",
       "year": 2026,
       "journal": "Journal of vascular research",
-      "publication_type": "Journal Article",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42301946/",
+      "publication_type": "Journal Article, Randomized Controlled Trial, Comparative Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138127/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -3765,6 +3795,21 @@
       "journal": "Cardiorenal medicine",
       "publication_type": "Journal Article, Multicenter Study, Randomized Controlled Trial",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42247324/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-42276293",
+      "source": "PubMed",
+      "pmid": "42276293",
+      "nct_id": "",
+      "doi": "10.1016/j.advms.2026.06.002",
+      "title": "Etiology of heart failure across the ejection fraction spectrum and association with mortality - insight from the HEart failuRe ObsErvational study (HEROES).",
+      "year": 2026,
+      "journal": "Advances in medical sciences",
+      "publication_type": "Journal Article, Observational Study, Multicenter Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42276293/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -5330,6 +5375,21 @@
       "provenance": "ClinicalTrials.gov API v2"
     },
     {
+      "id": "pmid-43136002",
+      "source": "PubMed",
+      "pmid": "43136002",
+      "nct_id": "",
+      "doi": "10.1093/eschf/xvag291",
+      "title": "Incretin Therapy in Obesity-Related Heart Failure with Mildly Reduced or Preserved Ejection Fraction: A Meta-Analysis.",
+      "year": 2026,
+      "journal": "ESC heart failure",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136002/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-42466348",
       "source": "PubMed",
       "pmid": "42466348",
@@ -5700,6 +5760,21 @@
       "journal": "European journal of heart failure",
       "publication_type": "Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43070118/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-42617821",
+      "source": "PubMed",
+      "pmid": "42617821",
+      "nct_id": "",
+      "doi": "10.1016/j.echo.2026.08.011",
+      "title": "Left Atrial Stiffness Index for Refining Diastolic Stress Test Selection in Suspected Heart Failure with Preserved Ejection Fraction.",
+      "year": 2026,
+      "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+      "publication_type": "Journal Article, Multicenter Study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42617821/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -7475,6 +7550,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-42692159",
+      "source": "PubMed",
+      "pmid": "42692159",
+      "nct_id": "",
+      "doi": "10.1016/j.echo.2026.08.026",
+      "title": "Prognostic Implications of the 2025 American Society of Echocardiography Guidelines for the Evaluation of Left Ventricular Diastolic Function in Heart Failure with Preserved Ejection Fraction and Atrial Fibrillation.",
+      "year": 2026,
+      "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42692159/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-42061727",
       "source": "PubMed",
       "pmid": "42061727",
@@ -8180,6 +8270,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-42637156",
+      "source": "PubMed",
+      "pmid": "42637156",
+      "nct_id": "",
+      "doi": "10.1016/j.echo.2026.08.015",
+      "title": "Right Ventricular-Pulmonary Artery Coupling by 3-Dimensional Echocardiography Predicts Outcomes in Heart Failure with Preserved Ejection Fraction.",
+      "year": 2026,
+      "journal": "Journal of the American Society of Echocardiography : official publication of the American Society of Echocardiography",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42637156/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-41787286",
       "source": "PubMed",
       "pmid": "41787286",
@@ -8443,7 +8548,7 @@
       "title": "Senescence biomarkers predict physical function and clinical outcomes after heart failure hospitalization: insights from REHAB-HF.",
       "year": 2026,
       "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
-      "publication_type": "Journal Article, Randomized Controlled Trial",
+      "publication_type": "Journal Article, Multicenter Study, Randomized Controlled Trial",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42968386/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
@@ -9405,6 +9510,21 @@
       "journal": "ESC heart failure",
       "publication_type": "Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42413069/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43139733",
+      "source": "PubMed",
+      "pmid": "43139733",
+      "nct_id": "",
+      "doi": "10.1016/j.hlc.2026.07.1155",
+      "title": "The Impact of Funding Restrictions on the Prescribing of Sodium-Glucose Cotransporter 2 Inhibitors in Adult Heart Failure Management.",
+      "year": 2026,
+      "journal": "Heart, lung & circulation",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139733/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -71415,23 +71535,23 @@
       "source": "PubMed",
       "query_label": "hfpef",
       "query": "(\"heart failure with preserved ejection fraction\"[Title/Abstract] OR HFpEF[Title/Abstract] OR \"diastolic heart failure\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 4026,
-      "retrieved": 4026,
+      "reported_matches": 4034,
+      "retrieved": 4034,
       "search_truncated": false
     },
     {
       "source": "PubMed",
       "query_label": "hfmrEF",
       "query": "(\"heart failure with mildly reduced ejection fraction\"[Title/Abstract] OR HFmrEF[Title/Abstract] OR \"heart failure with normal ejection fraction\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 719,
-      "retrieved": 719,
+      "reported_matches": 721,
+      "retrieved": 721,
       "search_truncated": false
     },
     {
       "source": "ClinicalTrials.gov",
       "query": "\"heart failure with preserved ejection fraction\"",
       "reported_matches": null,
-      "retrieved": 677,
+      "retrieved": 678,
       "search_truncated": false
     }
   ]
