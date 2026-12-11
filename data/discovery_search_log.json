@@ -8,23 +8,23 @@
     "source": "PubMed",
     "query_label": "hfpef",
     "query": "(\"heart failure with preserved ejection fraction\"[Title/Abstract] OR HFpEF[Title/Abstract] OR \"diastolic heart failure\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-    "reported_matches": 4035,
-    "retrieved": 4035,
+    "reported_matches": 4041,
+    "retrieved": 4041,
     "search_truncated": false
   },
   {
     "source": "PubMed",
     "query_label": "hfmrEF",
     "query": "(\"heart failure with mildly reduced ejection fraction\"[Title/Abstract] OR HFmrEF[Title/Abstract] OR \"heart failure with normal ejection fraction\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-    "reported_matches": 722,
-    "retrieved": 722,
+    "reported_matches": 723,
+    "retrieved": 723,
     "search_truncated": false
   },
   {
     "source": "ClinicalTrials.gov",
     "query": "\"heart failure with preserved ejection fraction\"",
     "reported_matches": null,
-    "retrieved": 678,
+    "retrieved": 679,
     "search_truncated": false
   }
 ]

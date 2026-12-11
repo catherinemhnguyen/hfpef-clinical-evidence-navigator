@@ -1675,6 +1675,146 @@
       "status": "identity_match",
       "source": "PubMed EFetch",
       "flags": []
+    },
+    "pmid-43164278": {
+      "fingerprint": "1d3faf1f462938cda4bc88330e8208d35ae69d6904e0b735c8f93ad0df66bf52",
+      "checked_at_utc": "2026-12-11T09:57:08+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41771075": {
+      "fingerprint": "2be3c92eff3b68af9c03edbfff50db2cd94403f186ebf67c7131820ab3a3d619",
+      "checked_at_utc": "2026-12-11T09:57:09+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42205792": {
+      "fingerprint": "a7638c3052000a8e7f510bfb7366b0a72afafa9ab6044d2dcedc4d6558e2f6f1",
+      "checked_at_utc": "2026-12-11T09:57:09+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41956339": {
+      "fingerprint": "50ad710c057301d1ba1b9dd0228d226c3687fcf830658522bd3e6a70befb8600",
+      "checked_at_utc": "2026-12-11T09:57:09+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "nct-NCT07661732": {
+      "fingerprint": "61934ffac54873d45df4b71e6625d8a1a884560d411e93407a94eec5198ddfa9",
+      "checked_at_utc": "2026-12-11T09:57:10+00:00",
+      "status": "identity_match",
+      "source": "ClinicalTrials.gov API v2",
+      "flags": []
+    },
+    "pmid-42532259": {
+      "fingerprint": "d87fe37c577c13a9a4cf5e1817e995fcf9ef4ac5844255d54ca5a4d70b3fd2aa",
+      "checked_at_utc": "2026-12-11T09:57:10+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "nct-NCT07385417": {
+      "fingerprint": "dd2d7451d19c53a120dd69fc8748e4b16356d13ca14fbdded241a1f051081413",
+      "checked_at_utc": "2026-12-11T09:57:10+00:00",
+      "status": "identity_match",
+      "source": "ClinicalTrials.gov API v2",
+      "flags": []
+    },
+    "pmid-41947187": {
+      "fingerprint": "e00327939d64ff421d3301941933ea0c2bc0af9521642a40995aeb84245524dc",
+      "checked_at_utc": "2026-12-11T09:57:11+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41903165": {
+      "fingerprint": "5464632f226a87986741cf3b3058afc6340fce5df4906e6e63b273f1c085c5e6",
+      "checked_at_utc": "2026-12-11T09:57:11+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-43078855": {
+      "fingerprint": "6e8b236721dffe1e3afc0ab05180c6e7ab1a5859af668ebd7b30861db1f9e22a",
+      "checked_at_utc": "2026-12-11T09:57:11+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "nct-NCT07599293": {
+      "fingerprint": "24ed6202b6a58fe408ee9a21dfa2d0e561237d3faa0fe132eea7f881ead762ee",
+      "checked_at_utc": "2026-12-11T09:57:12+00:00",
+      "status": "identity_match",
+      "source": "ClinicalTrials.gov API v2",
+      "flags": []
+    },
+    "pmid-42774539": {
+      "fingerprint": "af84a1d4be5491dc3b09ad263d3a8a07cf5461ac0cde4bcc7ebfeaa22d370653",
+      "checked_at_utc": "2026-12-11T09:57:12+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42257781": {
+      "fingerprint": "a5f094580fa372a4bb25ee9f435eb358c60fd243729f8562174795195b0acb01",
+      "checked_at_utc": "2026-12-11T09:57:12+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42683520": {
+      "fingerprint": "325969f27241af27ac79a8aac484e879a8fabbeaa5b473e08f88464e4b6e67c8",
+      "checked_at_utc": "2026-12-11T09:57:13+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42710016": {
+      "fingerprint": "31442e68f0e87fce943a475b850a8e46d33a1ab823dc8763090b6afc47b46529",
+      "checked_at_utc": "2026-12-11T09:57:13+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41711220": {
+      "fingerprint": "789b190aaa76f79c6832976f7eb5d5fe77ade0f1eb9f9b536b50eb31059dcae0",
+      "checked_at_utc": "2026-12-11T09:57:13+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42247324": {
+      "fingerprint": "d0dbc53f550ddb076f1a0a354df99ea5641ae19e808ec9e7c2bcbabe11dfe3e6",
+      "checked_at_utc": "2026-12-11T09:57:14+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42276293": {
+      "fingerprint": "f6cc41110bead08fc0a08223675ad3d721226d356602377f75bf9460649b4f29",
+      "checked_at_utc": "2026-12-11T09:57:14+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42293723": {
+      "fingerprint": "76b4356395fc2b041848bb7d6eba2772f4df93ccc5824f1dae2d97ecffea284f",
+      "checked_at_utc": "2026-12-11T09:57:15+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42495454": {
+      "fingerprint": "d3ffc29c38d95fd682d078e42481a25e604b4192adf9933cb7fc76d2b4f99749",
+      "checked_at_utc": "2026-12-11T09:57:15+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
     }
   }
 }
