@@ -1,6 +1,6 @@
 {
   "project": "HFpEF Clinical Evidence Navigator",
-  "generated_at": "2026-12-11T09:57:08+00:00",
+  "generated_at": "2026-12-14T10:28:34+00:00",
   "discovery_method": "Public API bibliographic discovery; clinical eligibility and outcome review pending",
   "not_systematic_review": true,
   "candidates": [
@@ -3035,6 +3035,21 @@
       "provenance": "ClinicalTrials.gov API v2"
     },
     {
+      "id": "pmid-43178415",
+      "source": "PubMed",
+      "pmid": "43178415",
+      "nct_id": "",
+      "doi": "10.15420/cfr.2026.06",
+      "title": "Early Diagnosis, Deep Phenotyping and Assessment of Microvascular Dysfunction in Community-based Heart Failure Patients: A Pilot Study Using the HeartBus Concept.",
+      "year": 2026,
+      "journal": "Cardiac failure review",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178415/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-42433133",
       "source": "PubMed",
       "pmid": "42433133",
@@ -3385,7 +3400,7 @@
       "pmid": "43000112",
       "nct_id": "",
       "doi": "10.1038/s41591-026-04787-8",
-      "title": "Effects of semaglutide on cardiac structure and function in heart failure with preserved ejection fraction and obesity: a pre-specified cardiac magnetic resonance substudy of the CAMEO-SEMA trial.",
+      "title": "Effects of semaglutide on cardiac structure and function in heart failure with preserved ejection fraction and obesity: a prespecified cardiac magnetic resonance substudy of the CAMEO-SEMA trial.",
       "year": 2026,
       "journal": "Nature medicine",
       "publication_type": "Journal Article",
@@ -3980,6 +3995,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43175208",
+      "source": "PubMed",
+      "pmid": "43175208",
+      "nct_id": "",
+      "doi": "10.3390/jcm15239254",
+      "title": "Exercise-Based Cardiac Rehabilitation Across the Heart Failure Spectrum.",
+      "year": 2026,
+      "journal": "Journal of clinical medicine",
+      "publication_type": "Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175208/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "nct-NCT07727096",
       "source": "ClinicalTrials.gov",
       "pmid": "",
@@ -4185,6 +4215,21 @@
       "journal": "",
       "publication_type": "INTERVENTIONAL",
       "url": "https://clinicaltrials.gov/study/NCT07575672",
+      "discovery_status": "Pending screening",
+      "source_kind": "Trial registry",
+      "provenance": "ClinicalTrials.gov API v2"
+    },
+    {
+      "id": "nct-NCT07987460",
+      "source": "ClinicalTrials.gov",
+      "pmid": "",
+      "nct_id": "NCT07987460",
+      "doi": "",
+      "title": "Finerenone to Prevent Atrial Fibrillation Recurrence After Catheter Ablation in Patients With Heart Failure With Preserved Ejection Fraction (FINE-AF)",
+      "year": 2026,
+      "journal": "",
+      "publication_type": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT07987460",
       "discovery_status": "Pending screening",
       "source_kind": "Trial registry",
       "provenance": "ClinicalTrials.gov API v2"
@@ -4425,6 +4470,21 @@
       "journal": "The American journal of cardiology",
       "publication_type": "Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166782/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43179266",
+      "source": "PubMed",
+      "pmid": "43179266",
+      "nct_id": "",
+      "doi": "10.1016/j.jacasi.2026.10.031",
+      "title": "Guideline-Directed Medical Therapy Implementation and Titration Gaps in Heart Failure in Vietnam: The MCR-HF Registry.",
+      "year": 2026,
+      "journal": "JACC. Asia",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179266/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -5165,6 +5225,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43168693",
+      "source": "PubMed",
+      "pmid": "43168693",
+      "nct_id": "",
+      "doi": "10.1253/circrep.CR-26-0268",
+      "title": "Impact of Mean Corpuscular Volume on Prognosis in Patients With Acute Decompensated Heart Failure With Preserved Ejection Fraction: Insights From the PURSUIT-HFpEF Registry.",
+      "year": 2026,
+      "journal": "Circulation reports",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168693/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-42135627",
       "source": "PubMed",
       "pmid": "42135627",
@@ -5390,6 +5465,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43179997",
+      "source": "PubMed",
+      "pmid": "43179997",
+      "nct_id": "",
+      "doi": "10.1016/j.cardfail.2026.12.014",
+      "title": "Income Inequality and Heart Failure Outcomes: Global Analysis of >12,000 Clinical Trial Participants Residing in 41 Countries.",
+      "year": 2026,
+      "journal": "Journal of cardiac failure",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179997/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "nct-NCT07413081",
       "source": "ClinicalTrials.gov",
       "pmid": "",
@@ -5440,10 +5530,10 @@
       "pmid": "43136002",
       "nct_id": "",
       "doi": "10.1093/eschf/xvag291",
-      "title": "Incretin Therapy in Obesity-Related Heart Failure with Mildly Reduced or Preserved Ejection Fraction: A Meta-Analysis.",
+      "title": "Incretin therapy in obesity-related heart failure with mildly reduced or preserved ejection fraction: a meta-analysis.",
       "year": 2026,
       "journal": "ESC heart failure",
-      "publication_type": "Journal Article",
+      "publication_type": "Journal Article, Meta-Analysis, Systematic Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43136002/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
@@ -71685,23 +71775,23 @@
       "source": "PubMed",
       "query_label": "hfpef",
       "query": "(\"heart failure with preserved ejection fraction\"[Title/Abstract] OR HFpEF[Title/Abstract] OR \"diastolic heart failure\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 4041,
-      "retrieved": 4041,
+      "reported_matches": 4045,
+      "retrieved": 4045,
       "search_truncated": false
     },
     {
       "source": "PubMed",
       "query_label": "hfmrEF",
       "query": "(\"heart failure with mildly reduced ejection fraction\"[Title/Abstract] OR HFmrEF[Title/Abstract] OR \"heart failure with normal ejection fraction\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 723,
-      "retrieved": 723,
+      "reported_matches": 725,
+      "retrieved": 725,
       "search_truncated": false
     },
     {
       "source": "ClinicalTrials.gov",
       "query": "\"heart failure with preserved ejection fraction\"",
       "reported_matches": null,
-      "retrieved": 679,
+      "retrieved": 680,
       "search_truncated": false
     }
   ]
