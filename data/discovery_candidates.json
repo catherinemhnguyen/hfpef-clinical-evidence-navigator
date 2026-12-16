@@ -1,6 +1,6 @@
 {
   "project": "HFpEF Clinical Evidence Navigator",
-  "generated_at": "2026-12-14T10:28:34+00:00",
+  "generated_at": "2026-12-16T18:55:49+00:00",
   "discovery_method": "Public API bibliographic discovery; clinical eligibility and outcome review pending",
   "not_systematic_review": true,
   "candidates": [
@@ -528,6 +528,21 @@
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "nct-NCT07991230",
+      "source": "ClinicalTrials.gov",
+      "pmid": "",
+      "nct_id": "NCT07991230",
+      "doi": "",
+      "title": "Accelerating Heart Failure Treatment in the Community (ACCELERATE-HFpEF)",
+      "year": 2026,
+      "journal": "",
+      "publication_type": "INTERVENTIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT07991230",
+      "discovery_status": "Pending screening",
+      "source_kind": "Trial registry",
+      "provenance": "ClinicalTrials.gov API v2"
     },
     {
       "id": "nct-NCT07365501",
@@ -2763,6 +2778,21 @@
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "nct-NCT07991672",
+      "source": "ClinicalTrials.gov",
+      "pmid": "",
+      "nct_id": "NCT07991672",
+      "doi": "",
+      "title": "Diagnostic and Prognostic Value of Bone Scintigraphy in Cardiac Amyloidosis",
+      "year": 2026,
+      "journal": "",
+      "publication_type": "OBSERVATIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT07991672",
+      "discovery_status": "Pending screening",
+      "source_kind": "Trial registry",
+      "provenance": "ClinicalTrials.gov API v2"
     },
     {
       "id": "pmid-42115565",
@@ -9660,6 +9690,21 @@
       "journal": "Cardiology journal",
       "publication_type": "Journal Article, Multicenter Study, Observational Study, Comparative Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41171008/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43189953",
+      "source": "PubMed",
+      "pmid": "43189953",
+      "nct_id": "",
+      "doi": "10.1021/acsmedchemlett.6c00580",
+      "title": "The Discovery of Ulacamten, a Cardiac Myosin Inhibitor for the Treatment of Heart Failure with Preserved Ejection Fraction.",
+      "year": 2026,
+      "journal": "ACS medicinal chemistry letters",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189953/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -71775,8 +71820,8 @@
       "source": "PubMed",
       "query_label": "hfpef",
       "query": "(\"heart failure with preserved ejection fraction\"[Title/Abstract] OR HFpEF[Title/Abstract] OR \"diastolic heart failure\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 4045,
-      "retrieved": 4045,
+      "reported_matches": 4046,
+      "retrieved": 4046,
       "search_truncated": false
     },
     {
@@ -71791,7 +71836,7 @@
       "source": "ClinicalTrials.gov",
       "query": "\"heart failure with preserved ejection fraction\"",
       "reported_matches": null,
-      "retrieved": 680,
+      "retrieved": 682,
       "search_truncated": false
     }
   ]
