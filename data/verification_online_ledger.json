@@ -1037,13 +1037,6 @@
       "source": "PubMed EFetch",
       "flags": []
     },
-    "pmid-42361317": {
-      "fingerprint": "6d247c7d270a6d39d25ca95975551b35c37f55d4829fd2573e8d42aca2fdb6d6",
-      "checked_at_utc": "2026-11-30T09:37:52+00:00",
-      "status": "identity_match",
-      "source": "PubMed EFetch",
-      "flags": []
-    },
     "pmid-41804888": {
       "fingerprint": "9c17e4a5832d91cf7ba29c00f99b32ed0701664154bd720ff9dad4a297a5ddb2",
       "checked_at_utc": "2026-11-30T09:37:52+00:00",
@@ -1098,13 +1091,6 @@
     "pmid-42228345": {
       "fingerprint": "dded6b33b60ae882df7adc2386b12619aa79930c573fdd8eb40f00f2deb3fbf8",
       "checked_at_utc": "2026-11-30T09:37:54+00:00",
-      "status": "identity_match",
-      "source": "PubMed EFetch",
-      "flags": []
-    },
-    "pmid-42178507": {
-      "fingerprint": "deb559d8804cb80666b0531ee86005386e7d2cccb77e095fc968910a7052f5dd",
-      "checked_at_utc": "2026-11-30T09:37:55+00:00",
       "status": "identity_match",
       "source": "PubMed EFetch",
       "flags": []
@@ -2087,6 +2073,146 @@
     "pmid-42654343": {
       "fingerprint": "5ebb96d6d6c293ae6e01ca162fc78a3adc728a8ed4d9c6d176b01f837b03f58b",
       "checked_at_utc": "2026-12-16T18:55:57+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42813746": {
+      "fingerprint": "b3e1a6a1bf38be80d1bc0650ef4555fa2ae78a561dd80a243eed3f0aa5b06276",
+      "checked_at_utc": "2026-12-18T15:00:06+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-43203050": {
+      "fingerprint": "69fa23e0fc5eedaba0d76a951e80770d6520d44c34b52f01c2e884e89ee55034",
+      "checked_at_utc": "2026-12-18T15:00:07+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42361317": {
+      "fingerprint": "c737010ef4f8804306445cf3c2209a3433d2269a55c5e432c2aaef799965e7fb",
+      "checked_at_utc": "2026-12-18T15:00:07+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42178507": {
+      "fingerprint": "12ca104616c6210ea686bd69ca5ff96a2a914448744dfdbe846be3b128411b1e",
+      "checked_at_utc": "2026-12-18T15:00:09+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41928191": {
+      "fingerprint": "8e72a275dc3e956a85cb099c2611ac8582ac6fdb580a1711be1f41b013617abb",
+      "checked_at_utc": "2026-12-18T15:00:10+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-43166782": {
+      "fingerprint": "48626554844714b5672895e146dbe48bff01bb51d7c6e9cb732aaa417f1af275",
+      "checked_at_utc": "2026-12-18T15:00:10+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-43179266": {
+      "fingerprint": "800e67aded6f81690aedb6256bd15bb54a0f8e15301ee221caae1a6736ef31a3",
+      "checked_at_utc": "2026-12-18T15:00:11+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42384499": {
+      "fingerprint": "b02a1fe061ede4abdff4fa7e9aa8cc6b6598cd321ab21d60fdb2b46532dac440",
+      "checked_at_utc": "2026-12-18T15:00:11+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42886173": {
+      "fingerprint": "909828371ac5872c0758c1d9c3b185ed0765a1d8e742e97c606d401b9b7a9ea7",
+      "checked_at_utc": "2026-12-18T15:00:12+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41651170": {
+      "fingerprint": "49562f59eb083ff800ac80a031d38e02dd8d5f7138049a4a6b975b2806b0468a",
+      "checked_at_utc": "2026-12-18T15:00:12+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-43066674": {
+      "fingerprint": "81ec6b376ba506f8ea3491d18a8a05a5e1da0930d8e085d5d77f9d030bb0cda4",
+      "checked_at_utc": "2026-12-18T15:00:13+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41711165": {
+      "fingerprint": "e1deb364920e25dff85208d6e7e494179a8a1baf24d929a79a57411bd651f8a6",
+      "checked_at_utc": "2026-12-18T15:00:13+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41530745": {
+      "fingerprint": "3406e8a9026f4d230d56da02e8a0fce901fc257942cd2ab77ea2ba869f72b6ce",
+      "checked_at_utc": "2026-12-18T15:00:14+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42099500": {
+      "fingerprint": "67e96bd685795f975f2ec3cede836e2c1e2b8fe0e290948427173f8d5f7aa7ca",
+      "checked_at_utc": "2026-12-18T15:00:15+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42971403": {
+      "fingerprint": "d4c41ebb0b8a72f6c83ce2cf2405b5a60779d3afd51cd74d260fb6ae9b78c091",
+      "checked_at_utc": "2026-12-18T15:00:15+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42268170": {
+      "fingerprint": "fb6e4f8823fbcae2602993e6eaea0f734769727f8dcbce597303066b32293683",
+      "checked_at_utc": "2026-12-18T15:00:16+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41641552": {
+      "fingerprint": "29e769c61870847c980ebb096a74b4ba6bb606c3cd0d8ae353526b7701935362",
+      "checked_at_utc": "2026-12-18T15:00:16+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-41823368": {
+      "fingerprint": "bdae90f24e6671a65befa4d346b02dc5331a057e2aeda0eef6b32b1f3e916e72",
+      "checked_at_utc": "2026-12-18T15:00:17+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42614974": {
+      "fingerprint": "4618deb785790cc01b5b74be6601194782ca3445ef7d16c793ee2c5c853792cd",
+      "checked_at_utc": "2026-12-18T15:00:18+00:00",
+      "status": "identity_match",
+      "source": "PubMed EFetch",
+      "flags": []
+    },
+    "pmid-42065702": {
+      "fingerprint": "dac4cdfbcc6c5cef3630b3c21e1b5a89f1e7eaa18ac30c1ddf5ce60f9350591b",
+      "checked_at_utc": "2026-12-18T15:00:18+00:00",
       "status": "identity_match",
       "source": "PubMed EFetch",
       "flags": []
