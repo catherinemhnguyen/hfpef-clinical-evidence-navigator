@@ -1,6 +1,6 @@
 {
   "project": "HFpEF Clinical Evidence Navigator",
-  "generated_at": "2026-12-23T15:47:38+00:00",
+  "generated_at": "2026-12-25T15:42:54+00:00",
   "discovery_method": "Public API bibliographic discovery; clinical eligibility and outcome review pending",
   "not_systematic_review": true,
   "candidates": [
@@ -45,6 +45,21 @@
       "journal": "The American journal of cardiology",
       "publication_type": "Journal Article, Observational Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42815751/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-41027768",
+      "source": "PubMed",
+      "pmid": "41027768",
+      "nct_id": "",
+      "doi": "10.1016/j.jfma.2025.09.033",
+      "title": "Discriminative ability of left atrial strain in heart failure with mildly reduced ejection fraction.",
+      "year": 2027,
+      "journal": "Journal of the Formosan Medical Association = Taiwan yi zhi",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41027768/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -165,6 +180,21 @@
       "journal": "Nutrition, metabolism, and cardiovascular diseases : NMCD",
       "publication_type": "Journal Article, Multicenter Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42763235/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-42755225",
+      "source": "PubMed",
+      "pmid": "42755225",
+      "nct_id": "",
+      "doi": "10.1002/bcp.70828",
+      "title": "Targeting the cardiohepatic-metabolic axis: GLP-1-based and incretin multi-agonist therapies in MASH.",
+      "year": 2027,
+      "journal": "British journal of clinical pharmacology",
+      "publication_type": "Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42755225/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -665,6 +695,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43233024",
+      "source": "PubMed",
+      "pmid": "43233024",
+      "nct_id": "",
+      "doi": "10.1109/EMBC60369.2026.11837344",
+      "title": "Addressing Class Imbalance in Multiclass Heart Failure Classification via High-Fidelity Synthetic Patient Cohorts.",
+      "year": 2026,
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233024/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-42136002",
       "source": "PubMed",
       "pmid": "42136002",
@@ -720,6 +765,21 @@
       "journal": "Journal of the American Heart Association",
       "publication_type": "Journal Article, Multicenter Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42858025/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43238853",
+      "source": "PubMed",
+      "pmid": "43238853",
+      "nct_id": "",
+      "doi": "10.3390/jpm16120611",
+      "title": "Aging, Klotho, and Mitochondrial Dysfunction in Cardiovascular-Kidney-Metabolic Syndrome: From Biological Mechanisms to Hypothesis-Generating Frameworks for Personalized Care.",
+      "year": 2026,
+      "journal": "Journal of personalized medicine",
+      "publication_type": "Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238853/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -1198,7 +1258,7 @@
       "title": "Association of Obesity with Kidney Function Outcomes in Heart Failure with Preserved Ejection Fraction.",
       "year": 2026,
       "journal": "Kidney360",
-      "publication_type": "Journal Article",
+      "publication_type": "Journal Article, Randomized Controlled Trial",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41920703/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
@@ -1545,6 +1605,21 @@
       "journal": "World journal of critical care medicine",
       "publication_type": "Journal Article, Review",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43214273/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43235217",
+      "source": "PubMed",
+      "pmid": "43235217",
+      "nct_id": "",
+      "doi": "10.1186/s12933-026-03474-9",
+      "title": "Body mass-associated DNA methylation patterns in heart failure are linked to metabolic and inflammatory pathways.",
+      "year": 2026,
+      "journal": "Cardiovascular diabetology",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235217/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -5375,6 +5450,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-41565460",
+      "source": "PubMed",
+      "pmid": "41565460",
+      "nct_id": "",
+      "doi": "10.1136/heartjnl-2025-326808",
+      "title": "Impact and prognostic implications of aortic stenosis across the heart failure spectrum: a cohort study.",
+      "year": 2026,
+      "journal": "Heart (British Cardiac Society)",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41565460/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-40998160",
       "source": "PubMed",
       "pmid": "40998160",
@@ -7250,6 +7340,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43231480",
+      "source": "PubMed",
+      "pmid": "43231480",
+      "nct_id": "",
+      "doi": "10.1001/jamacardio.2026.5858",
+      "title": "Outpatient Oral Diuretic Intensification as an End Point in Heart Failure Clinical Trials.",
+      "year": 2026,
+      "journal": "JAMA cardiology",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231480/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-43009431",
       "source": "PubMed",
       "pmid": "43009431",
@@ -7350,6 +7455,21 @@
       "journal": "International journal of cardiology",
       "publication_type": "Journal Article, Multicenter Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42749086/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43238413",
+      "source": "PubMed",
+      "pmid": "43238413",
+      "nct_id": "",
+      "doi": "10.3390/jcdd13120668",
+      "title": "Pharmacological Innovations and Clinical Significance of Finerenone in Women with Heart Failure with Preserved Ejection Fraction.",
+      "year": 2026,
+      "journal": "Journal of cardiovascular development and disease",
+      "publication_type": "Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238413/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -9705,21 +9825,6 @@
       "journal": "BMC cardiovascular disorders",
       "publication_type": "Controlled Clinical Trial, Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42021144/",
-      "discovery_status": "Pending screening",
-      "source_kind": "Journal publication",
-      "provenance": "PubMed ESummary API"
-    },
-    {
-      "id": "pmid-42755225",
-      "source": "PubMed",
-      "pmid": "42755225",
-      "nct_id": "",
-      "doi": "10.1002/bcp.70828",
-      "title": "Targeting the cardiohepatic-metabolic axis: GLP-1-based and incretin multi-agonist therapies in MASH.",
-      "year": 2026,
-      "journal": "British journal of clinical pharmacology",
-      "publication_type": "Journal Article, Review",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42755225/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -72150,16 +72255,16 @@
       "source": "PubMed",
       "query_label": "hfpef",
       "query": "(\"heart failure with preserved ejection fraction\"[Title/Abstract] OR HFpEF[Title/Abstract] OR \"diastolic heart failure\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 4067,
-      "retrieved": 4067,
+      "reported_matches": 4073,
+      "retrieved": 4073,
       "search_truncated": false
     },
     {
       "source": "PubMed",
       "query_label": "hfmrEF",
       "query": "(\"heart failure with mildly reduced ejection fraction\"[Title/Abstract] OR HFmrEF[Title/Abstract] OR \"heart failure with normal ejection fraction\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 730,
-      "retrieved": 730,
+      "reported_matches": 732,
+      "retrieved": 732,
       "search_truncated": false
     },
     {
