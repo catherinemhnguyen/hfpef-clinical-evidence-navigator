@@ -1,6 +1,6 @@
 {
   "project": "HFpEF Clinical Evidence Navigator",
-  "generated_at": "2026-12-25T15:42:54+00:00",
+  "generated_at": "2026-12-28T18:58:31+00:00",
   "discovery_method": "Public API bibliographic discovery; clinical eligibility and outcome review pending",
   "not_systematic_review": true,
   "candidates": [
@@ -30,6 +30,21 @@
       "journal": "Pakistan journal of pharmaceutical sciences",
       "publication_type": "Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43219964/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43198885",
+      "source": "PubMed",
+      "pmid": "43198885",
+      "nct_id": "",
+      "doi": "10.1016/j.ijcard.2026.135150",
+      "title": "Clinical outcomes associated with glucagon-like peptide-1-based therapies following hospitalization for heart failure with preserved ejection fraction.",
+      "year": 2027,
+      "journal": "International journal of cardiology",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198885/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -4545,6 +4560,21 @@
       "journal": "Cardiovascular drugs and therapy",
       "publication_type": "Journal Article, Comparative Study",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41313540/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43243169",
+      "source": "PubMed",
+      "pmid": "43243169",
+      "nct_id": "",
+      "doi": "10.1016/j.amjcard.2026.12.034",
+      "title": "Finerenone Versus Spironolactone in Heart Failure With Preserved Ejection Fraction, Chronic Kidney Disease, and Type 2 Diabetes: A Real-World Comparison.",
+      "year": 2026,
+      "journal": "The American journal of cardiology",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243169/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -9783,6 +9813,21 @@
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed listing manually cross-checked, 2026-11-12"
+    },
+    {
+      "id": "nct-NCT08012368",
+      "source": "ClinicalTrials.gov",
+      "pmid": "",
+      "nct_id": "NCT08012368",
+      "doi": "",
+      "title": "Symptom Change Across Clinical Phenotypes in HFpEF Patients Receiving Empagliflozin",
+      "year": 2026,
+      "journal": "",
+      "publication_type": "OBSERVATIONAL",
+      "url": "https://clinicaltrials.gov/study/NCT08012368",
+      "discovery_status": "Pending screening",
+      "source_kind": "Trial registry",
+      "provenance": "ClinicalTrials.gov API v2"
     },
     {
       "id": "pmid-42035239",
@@ -72255,8 +72300,8 @@
       "source": "PubMed",
       "query_label": "hfpef",
       "query": "(\"heart failure with preserved ejection fraction\"[Title/Abstract] OR HFpEF[Title/Abstract] OR \"diastolic heart failure\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 4073,
-      "retrieved": 4073,
+      "reported_matches": 4075,
+      "retrieved": 4075,
       "search_truncated": false
     },
     {
@@ -72271,7 +72316,7 @@
       "source": "ClinicalTrials.gov",
       "query": "\"heart failure with preserved ejection fraction\"",
       "reported_matches": null,
-      "retrieved": 684,
+      "retrieved": 685,
       "search_truncated": false
     }
   ]
