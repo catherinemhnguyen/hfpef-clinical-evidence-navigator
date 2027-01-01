@@ -1,6 +1,6 @@
 {
   "project": "HFpEF Clinical Evidence Navigator",
-  "generated_at": "2026-12-30T16:30:11+00:00",
+  "generated_at": "2027-01-01T16:39:37+00:00",
   "discovery_method": "Public API bibliographic discovery; clinical eligibility and outcome review pending",
   "not_systematic_review": true,
   "candidates": [
@@ -915,6 +915,21 @@
       "journal": "Clinical radiology",
       "publication_type": "Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42161171/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43262555",
+      "source": "PubMed",
+      "pmid": "43262555",
+      "nct_id": "",
+      "doi": "10.1371/journal.pone.0365226",
+      "title": "Anemia and iron deficiency in heart failure: Subtype-specific prevalence and risk factors.",
+      "year": 2026,
+      "journal": "PloS one",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262555/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -5060,6 +5075,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43261816",
+      "source": "PubMed",
+      "pmid": "43261816",
+      "nct_id": "",
+      "doi": "10.1080/0886022X.2026.2786261",
+      "title": "Heart failure with preserved ejection fraction and chronic kidney disease: disentangling structural kidney injury, hemodynamic dysfunction, and cardiorenal-metabolic phenotypes.",
+      "year": 2026,
+      "journal": "Renal failure",
+      "publication_type": "Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261816/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-42279020",
       "source": "PubMed",
       "pmid": "42279020",
@@ -7220,6 +7250,21 @@
       "provenance": "PubMed ESummary API"
     },
     {
+      "id": "pmid-43259641",
+      "source": "PubMed",
+      "pmid": "43259641",
+      "nct_id": "",
+      "doi": "10.2174/0109298673511769261121084142",
+      "title": "Obesity Pharmacotherapy: A Review of Mechanisms, Clinical Implications, and Emerging Therapies.",
+      "year": 2026,
+      "journal": "Current medicinal chemistry",
+      "publication_type": "Journal Article",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259641/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
       "id": "pmid-42217147",
       "source": "PubMed",
       "pmid": "42217147",
@@ -7740,6 +7785,21 @@
       "journal": "Pharmacology research & perspectives",
       "publication_type": "Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42101107/",
+      "discovery_status": "Pending screening",
+      "source_kind": "Journal publication",
+      "provenance": "PubMed ESummary API"
+    },
+    {
+      "id": "pmid-43260845",
+      "source": "PubMed",
+      "pmid": "43260845",
+      "nct_id": "",
+      "doi": "10.21037/cdt-2026-0408",
+      "title": "Post-infarction heart failure with preserved ejection fraction (HFpEF): an emerging phenotype distinct from classical comorbidity-driven HFpEF-a narrative review.",
+      "year": 2026,
+      "journal": "Cardiovascular diagnosis and therapy",
+      "publication_type": "Journal Article, Review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260845/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
       "provenance": "PubMed ESummary API"
@@ -9073,7 +9133,7 @@
       "title": "Salivary and serum levels of NT-proBNP, troponin, and high-sensitivity C-reactive protein in patients with heart failure.",
       "year": 2026,
       "journal": "PloS one",
-      "publication_type": "Journal Article",
+      "publication_type": "Journal Article, Research Support, Non-U.S. Gov't",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42758779/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
@@ -10228,7 +10288,7 @@
       "title": "The First 21-year Bibliometric Analysis of Renal Denervation for Heart Failure (2004-2024): Mapping Global Trends and Future Directions.",
       "year": 2026,
       "journal": "Current cardiology reviews",
-      "publication_type": "Journal Article, Review",
+      "publication_type": "Journal Article",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41941346/",
       "discovery_status": "Pending screening",
       "source_kind": "Journal publication",
@@ -72315,16 +72375,16 @@
       "source": "PubMed",
       "query_label": "hfpef",
       "query": "(\"heart failure with preserved ejection fraction\"[Title/Abstract] OR HFpEF[Title/Abstract] OR \"diastolic heart failure\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 4076,
-      "retrieved": 4076,
+      "reported_matches": 4080,
+      "retrieved": 4080,
       "search_truncated": false
     },
     {
       "source": "PubMed",
       "query_label": "hfmrEF",
       "query": "(\"heart failure with mildly reduced ejection fraction\"[Title/Abstract] OR HFmrEF[Title/Abstract] OR \"heart failure with normal ejection fraction\"[Title/Abstract]) AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR \"observational study\"[Publication Type] OR \"cohort studies\"[MeSH Terms] OR \"guideline\"[Publication Type] OR \"registry\"[Title/Abstract] OR \"trial\"[Title/Abstract])",
-      "reported_matches": 732,
-      "retrieved": 732,
+      "reported_matches": 733,
+      "retrieved": 733,
       "search_truncated": false
     },
     {
